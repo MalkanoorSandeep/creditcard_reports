@@ -1,0 +1,146 @@
+keyword,category
+GROCERY,Groceries
+GROCERIES,Groceries
+SUPERMARKET,Groceries
+SUPERMARKETS,Groceries
+FARMERS MARKET,Groceries
+MARKET,Groceries
+PATEL BROTHERS,Groceries
+VILLAGERS,Groceries
+WHOLE FOODS,Groceries
+TRADER JOE,Groceries
+SHOPRITE,Groceries
+ALDI,Groceries
+KROGER,Groceries
+COSTCO,Groceries
+SAM'S CLUB,Groceries
+BJS,Groceries
+WAL-MART SUPERCENTER,Groceries
+WALMART SUPERCENTER,Groceries
+DUNKIN,Restaurants
+STARBUCKS,Restaurants
+SMOOTHIE KING,Restaurants
+MCDONALD,Restaurants
+MCDONALDS,Restaurants
+CHIPOTLE,Restaurants
+SUBWAY,Restaurants
+WENDY'S,Restaurants
+TACO BELL,Restaurants
+BURGER KING,Restaurants
+PIZZA,Restaurants
+RESTAURANT,Restaurants
+RESTAURANTS,Restaurants
+CAFE,Restaurants
+TST*,Restaurants
+SQ*,Restaurants
+BAR,Restaurants
+LOUNGE,Restaurants
+TAVERN,Restaurants
+NIGHTCLUB,Restaurants
+BREWERY,Restaurants
+PUB,Restaurants
+GRILL,Restaurants
+DINER,Restaurants
+EATERY,Restaurants
+KITCHEN,Restaurants
+FOOD,Restaurants
+HALAL,Restaurants
+ICE CREAM,Restaurants
+UBER EATS,Restaurants
+DOORDASH,Restaurants
+GRUBHUB,Restaurants
+SHELL,Gas
+EXXON,Gas
+MOBIL,Gas
+BP,Gas
+GULF OIL,Gas
+CHEVRON,Gas
+SUNOCO,Gas
+VALERO,Gas
+WAWA,Gas
+7-ELEVEN,Gas
+GAS,Gas
+FUEL,Gas
+SERVICE STATION,Gas
+METRO,Transportation
+MTA,Transportation
+NJ TRANSIT,Transportation
+PATH,Transportation
+AMTRAK,Transportation
+UBER,Transportation
+LYFT,Transportation
+TOLL,Transportation
+EZPASS,Transportation
+PARKING,Transportation
+OPENAI,Subscriptions
+CHATGPT,Subscriptions
+APPLE.COM/BILL,Subscriptions
+NETFLIX,Subscriptions
+SPOTIFY,Subscriptions
+YOUTUBE,Subscriptions
+GOOGLE,Subscriptions
+MICROSOFT,Subscriptions
+ADOBE,Subscriptions
+UDEMY,Education
+COURSERA,Education
+LINKEDIN,Education
+AMAZON MKTPL,Shopping
+AMAZON,Shopping
+TARGET,Shopping
+WALMART.COM,Shopping
+BEST BUY,Shopping
+HOME DEPOT,Shopping
+LOWES,Shopping
+WOW DEALS,Shopping
+CLOUDY'S VAPE,Shopping
+VAPE,Shopping
+SMOKE SHOP,Shopping
+LAUNDRY,Laundry
+FOWLER LAUNDRY,Laundry
+DRY CLEAN,Laundry
+BOOST MOBILE,Utilities
+T-MOBILE,Utilities
+VERIZON,Utilities
+AT&T,Utilities
+SPECTRUM,Utilities
+COMCAST,Utilities
+OPTIMUM,Utilities
+PSEG,Utilities
+HOTEL,Travel
+MOTEL,Travel
+AIRBNB,Travel
+BOOKING.COM,Travel
+EXPEDIA,Travel
+DELTA,Travel
+UNITED AIRLINES,Travel
+AMERICAN AIRLINES,Travel
+SOUTHWEST,Travel
+JETBLUE,Travel
+CVS,Medical
+WALGREENS,Medical
+RITE AID,Medical
+PHARMACY,Medical
+DOCTOR,Medical
+DENTAL,Medical
+HOSPITAL,Medical
+INSURANCE,Insurance
+YSI*,Rent
+TROY HILLS,Rent
+RENT,Rent
+APARTMENT,Rent
+GYM,Fitness
+PLANET FITNESS,Fitness
+LA FITNESS,Fitness
+MOVIE,Entertainment
+CINEMA,Entertainment
+AMC,Entertainment
+GAME,Entertainment
+MARATHON,Gas
+DOLLAR GENERAL,Shopping
+UPS STORE,Shipping
+FEDEX,Shipping
+USPS,Shipping
+TEMPLE,Donations
+BAPS,Donations
+PEABODYS BILLIARDS,Entertainment
+BILLIARDS,Entertainment

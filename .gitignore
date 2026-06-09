@@ -1,0 +1,22 @@
+# Personal statement PDFs and generated reports
+input_pdfs/*
+output/*
+
+# Keep folders in the repo
+!input_pdfs/.gitkeep
+!output/.gitkeep
+
+# Python/cache files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# OS/editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Local secrets/env
+.env
+.venv/
+venv/
